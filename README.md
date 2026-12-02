@@ -12,6 +12,7 @@ Independent Open-Source Developer & Maintainer
 - **Live Project:** https://varastudyvault.site.je/
 - **Source Code:** https://github.com/Varaprasad-Jada/varastudy-vault
 - **Releases:** https://github.com/Varaprasad-Jada/varastudy-vault/releases
+- **First 10 Institutions:** [Free Initial Setup Support](FIRST-10-ONBOARDING.md)
 
 ![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759B?logo=wordpress&logoColor=white)
