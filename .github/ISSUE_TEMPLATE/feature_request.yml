@@ -1,0 +1,46 @@
+
+name: Feature Request
+description: Suggest a new feature or improvement for VaraStudy Vault.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement to VaraStudy Vault. Please describe your idea below.
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement you are suggesting.
+      placeholder: Explain your idea...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Explain why this feature would be useful.
+      placeholder: Describe the problem or limitation...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: How do you think it should work?
+      description: Describe your expected behavior or proposed solution.
+      placeholder: Explain how you imagine this feature working...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional details
+      description: Add examples, screenshots, or other relevant information.
+      placeholder: Additional context...
+    validations:
+      required: false
