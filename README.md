@@ -3,7 +3,15 @@
 [![VaraStudy Vault — Open-source WordPress theme for college study resources](https://github.com/Varaprasad-Jada/varastudy-vault/raw/main/varastudy-vault-banner.jpg)](https://github.com/Varaprasad-Jada/varastudy-vault/blob/main/varastudy-vault-banner.jpg)
 
 **Study · Learn · Grow**
-An independent classic WordPress theme for organizing college study resources.
+
+An independent, open-source classic WordPress theme built for VaraStudy Vault, an educational resource platform designed to help college students organize and access study materials and question papers by course, semester, and subject.
+
+**Created and maintained by Vara Prasad Jada**  
+Independent Open-Source Developer & Maintainer
+
+- **Live Project:** https://varastudyvault.site.je/
+- **Source Code:** https://github.com/Varaprasad-Jada/varastudy-vault
+- **Releases:** https://github.com/Varaprasad-Jada/varastudy-vault/releases
 
 ![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759B?logo=wordpress&logoColor=white)
